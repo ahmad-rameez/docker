@@ -1,0 +1,11 @@
+{
+  "name": "docker-basic",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node app.mjs"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}
